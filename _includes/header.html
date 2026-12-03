@@ -1,0 +1,19 @@
+<div class="py-3"></div>
+<div class="container">
+<div class="">
+    <div class="logo float-end">
+        <a href="{{ "/index" | relative_url }}"><img src="{{ "/assets/img/IGIS_LOGO.png" | relative_url }}"/></a>
+    </div>
+    <!-- Show main navbar when in large breakpoint -->
+    <div class="flex-column ps-4 d-none d-lg-flex">
+        <p class="lead m-0">
+            Impact of deep subglacial groundwater on ice stream flow in West Antarctica
+        </p>
+        {% include navbar.html %}
+    </div>
+    <!-- Show small navbar when below large breakpoint -->
+    <div class="flex-column ps-4 d-flex d-lg-none">
+        {% include navbar_small.html %}
+    </div>
+</div>
+</div>

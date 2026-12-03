@@ -1,0 +1,111 @@
+team:
+  - name: Bernd Kulessa
+    role: IGIS Principal Investigator, IGIS-AIR Co-Investigator
+    affiliation: Swansea University
+    photo: /assets/img/team/bernd.jpg
+    bio: Bernd Kulessa is a Professor of Glaciology and Geophysics at Swansea University, UK. He is the Principal Investigator of the NERC-funded IGIS project and member of the seismics and magnetotellurics field team, and a Co-Investigator of the IGIS-AIR project funded by the Grantham Foundation. Bernd is particularly excited about working with such an excellent team of leading international scientists and BAS operations experts, to measure and model the effect of deep subglacial groundwater on the flow of the overlying ice! In his spare time, he loves all things outdoors especially offroad cycling, hiking, Alpine skiing and scuba diving, and is often found listening to techno and heavy metal music.
+  
+  - name: Martin Siegert 
+    role: IGIS-AIR Principal Investigator, IGIS Co-Investigator
+    affiliation: University of Exeter
+    photo: /assets/img/team/martin.jpg
+    bio: Martin Siegert is a Professor at the University of Exeter, UK. He is Principal Investigator of the IGIS-AIR project and Co-investigator of the IGIS project. Funded by the Grantham Foundation, and working with our colleagues at AWI, IGIS-AIR will deploy an aircraft fitted with a 'swath' radar to map out in fine detail the subglacial environment of the IGIS field location, and key regions of the Institute Ice Stream. IGIS-AIR will be based at the ALE Camp at Union Glacier, which hopefully will have comms good enough to connect regularly with the on-ice IGIS team, and obtain lower-division football scores over the Christmas period.
+
+  - name: Alex Brisbourne
+    role: IGIS Co-Investigator
+    affiliation: British Antarctic Survey
+    photo: /assets/img/team/AlexBrisbourne.jpg
+    bio: Alex Brisbourne is a Glacier Geophysicist at the British Antarctic Survey. He has used seismics, radar and GPS techniques over multiple deep-field deployments across Antarctica to investigate the properties of the ice and what lies beneath it. In order to understand how the icesheets will evolve, and how they will contribute to sea level rise in the future, we need to understand how they are currently behaving and how the bed of the ice streams controls their behaviour. For the IGIS project, Alex will be leading the active seismic campaign to measure properties of the Earth beneath the ice, and how these properties control how the groundwater and ice interact.
+
+  - name: Adrian Luckman
+    role: IGIS Co-Investigator
+    affiliation: Swansea University
+
+  - name: TJ Young
+    role: IGIS Co-Investigator
+    affiliation: University of St Andrews
+
+  - name: Poul Christoffersen
+    role: Project Co-Lead
+    affiliation: University of Tasmania
+
+  - name: Anton Vestergaard Herdal
+    role: IGIS Team Member
+    affiliation: Alfred Wegener Institute
+
+  - name: Siobhan Killingbeck
+    role: IGIS Postdoctoral Researcher
+    affiliation: Swansea University
+    photo: /assets/img/team/Siobhan_K.jpg
+    bio: Siobhan Killingbeck is a postdoctoral researcher based at Swansea University for the IGIS project. She will work on ground-based geophysical data to improve our knowledge of the impact of deep subglacial groundwater on ice stream flow in West Antarctica.
+  
+  - name: Ryan Strickland
+    role: IGIS Postdoctoral Researcher
+    affiliation: University of St Andrews
+
+  - name: Anusha Goswami
+    role: Affiliated PhD Student
+    affiliation: University of St Andrews
+
+  - name: Jessica MacFarquhar
+    role: Affiliated PhD Student
+    affiliation: Swansea University
+
+  - name: Reka Ungar
+    role: Affiliated Masters by Research Student
+    affiliation: University of St Andrews
+
+  - name: Aisling Dunn
+    role: IGIS Team Member
+    affiliation: British Antarctic Survey
+
+ 
+  - name: Coen Hofstede
+    role: IGIS Team Member
+    affiliation: Alfred Wegener Institute
+    bio: "Coen Hofstede is a senior scientist at the Alfred Wegener Institute (AWI) in Bremerhaven, Germany. He likes camping in the snow. To be in the field, on the ice to be exact, he chose active seismics as his tool to answer the question: What lies beneath? Or, what is the basal boundary condition of the ice we study. Active seismics is extremely suitable for this purpose. It works even on ice shelves where it not only maps the ice base but also the seabed and deeper geological structures.  He firmly believes that nothing beats production but with as few people as possible. To get this done he uses a snowstreamer, preferably combined with a seismic vibrator, a vibe. We use a large set-up for long distances in easy terrain and, since 2014, and a small set-up to reach remote places. Tested in 2024 with great success and unmatched production rate at Thwaites Glacier, this set-up gives beautiful images of what lies beneath. For Institute Ice Stream (IGIS) we’ll use the large set up. Fun fact: I’m particularly proud of a seismic survey we just performed on Mount Ararat at 5050m where we were the only ones not looking for the Ark. Finally doing something useful on that mountain."
+    photo: /assets/img/team/coen.jpg
+
+  - name: Olaf Eisen
+    role: IGIS-AIR Co-Investigator, IGIS Team Member
+    affiliation: Alfred Wegener Institute
+
+  - name: Daniel Steinhage
+    role: IGIS-AIR Co-Investigator
+    affiliation: Alfred Wegener Institute
+
+  - name: Daniela Jansen
+    role: IGIS-AIR Co-Investigator
+    affiliation: Alfred Wegener Institute
+
+  - name: Emma Chizzali
+    role: IGIS Team Member
+    affiliation: Alfred Wegener Institute
+
+  - name: Anya Reading
+    role: IGIS Team Member
+    affiliation: University of Tasmania
+
+  - name: Becky Sanderson
+    role: IGIS-AIR Team Member
+    affiliation: Newcastle University
+
+  - name: Neil Ross
+    role: IGIS-AIR Co-Investigator
+    affiliation: Newcastle University
+
+  - name: Nick Withey
+    role: Traverse Vehicles Engineering Manager
+    affiliation: British Antarctic Survey
+
+  - name: Sam Hunt
+    role: Field Operations Manager
+    affiliation: British Antarctic Survey
+  
+  - name: Ben Stimson
+    role: IGIS Field Guide
+    affiliation: British Antarctic Survey
+
+  - name: Nathan Rhind
+    role: IGIS Field Guide
+    affiliation: British Antarctic Survey

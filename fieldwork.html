@@ -1,0 +1,50 @@
+---
+layout: splash
+title: Fieldwork
+splashimg: /assets/img/ground_based_bnanner.jpg
+---
+
+<div class="row">
+    
+    <div class="col-lg-12">
+        <h1>Ground-based Field work</h1>
+        <hr class="border-3"/>
+        <p>
+            We focus on the Institute Ice Stream, located in the central Weddell Sea sector of the West Antarctic Ice Sheet, and the nearby Bungenstock Ice Rise - a slow-flowing region that controls the border (or shear margin) of the ice stream.        
+        </p>
+        <p>
+            The Institute Ice Stream is underlain by a sedimentary basin, which provides an opportunity to investigate the relationship between deep geological groundwater reservoirs and the hydrological system beneath the ice.  
+        </p>   
+        <p>
+           Bungenstock Ice Rise provides an important comparison with the Institute Ice Stream. Its predominantly cold-based ice conditions offer the opportunity to investigate subsurface structure and the potential presence of groundwater and permafrost in a contrasting adjacent glacial environment.        
+        </p>
+    </div>
+</div>
+<div class="row">
+    <div class="col-lg-12">
+        <h2>Geophysical Methods</h2>
+        <hr class="border-2"/>
+        <p>
+            We will use a range of geophysical methods to investigate the state of the ice sheet below Institue Ice Stream: 
+        </p>
+    </div>
+</div>
+<div class="row row-cols-1 row-cols-md-4 g-4">
+    {% for instrument in site.data.instruments.instruments %}
+    <div class="col-md-3">
+        <div class="card" style="width: 100%;">
+            <img src="{{ instrument.imgurl | relative_url }}" class="card-img-top" alt="{{ instrument.name }}"/>
+            <div class="card-body d-flex flex-column">
+                <h4 class="card-title">{{ instrument.name }}</h4>
+                <p class="card-text">{{ instrument.text }}</p>
+                {% if instrument.link %}
+                <a href="{{ instrument.link | relative_url }}" class="btn btn-primary mt-auto align-self-centre">
+                    {{ instrument.linktext | default: "Learn more" }}
+                </a>
+                {% endif %}
+            </div>
+        </div>
+    </div>
+    {% endfor %}
+    </div>
+</div>

@@ -1,0 +1,71 @@
+<div class="container py-3">
+    <div class="footer-content border-top border-3">   
+        <div class="row">
+            <!-- Left Column: Institutions (4 of 12 columns on large screens) -->
+            <div class="col-lg-4 mt-3">
+                <h3>Institutions</h3>
+                <div class="d-flex flex-wrap align-items-center gap-3">
+                    {% for institution in site.data.institutions.institutions %}
+                    <div class="institution-logo py-2">
+                        <a href="{{ institution.url }}">
+                            <img src="{{ institution.logo | relative_url }}" alt="{{ institution.name }}" style="max-height: 55px; width: auto;" />
+                        </a>
+                    </div>
+                    {% endfor %}
+                </div>
+            </div>
+
+            <!-- Right Column: Support (8 of 12 columns on large screens, filling remaining width) -->
+            <div class="col-lg-8 mt-3">
+                <h3 class="mb-3">Support</h3>
+
+                <!-- Item 1: NERC -->
+                <div class="row align-items-center mb-3">
+                    <div class="col-4 col-sm-3 text-center">
+                        <img class="img-fluid" style="max-height: 60px;" src="{{ "/assets/img/logos/nerc.png" | relative_url }}" alt="NERC Logo" />
+                    </div>
+                    <div class="col-8 col-sm-9">
+                        The ground-based component of the IGIS project is funded by the 
+                        <a href="https://ukri.org/councils/nerc/">Natural Environmental Research Council</a> 
+                        Research Grant NE/R010838/1.
+                    </div>
+                </div>
+
+                <!-- Item 2: Grantham Foundation -->
+                <div class="row align-items-center mb-3">
+                    <div class="col-4 col-sm-3 text-center">
+                        <img class="img-fluid" style="max-height: 60px;" src="{{ "/assets/img/logos/grantham-foundation.jpg" | relative_url }}" alt="Grantham Foundation Logo" />
+                    </div>
+                    <div class="col-8 col-sm-9">
+                        The airborne component of the IGIS project is funded by the 
+                        <a href="https://granthamfoundation.org/">Grantham Foundation</a>.
+                    </div>
+                </div>
+
+                <!-- Item 3: AWI Helmholtz -->
+                <div class="row align-items-center mb-3">
+                    <div class="col-4 col-sm-3 text-center">
+                        <img class="img-fluid" style="max-height: 60px;" src="{{ "/assets/img/logos/awi-helmholtz.jpg" | relative_url }}" alt="AWI Helmholtz Logo" />
+                    </div>
+                    <div class="col-8 col-sm-9">
+                        Major ground and airborne geophysical and operations support are provided by the
+                        <a href="https://www.awi.de/en/">Alfred Wegener Institute</a>.
+                    </div>
+                </div>
+
+                <!-- Item 4: BAS -->
+                <div class="row align-items-center mb-3">
+                    <div class="col-4 col-sm-3 text-center">
+                        <img class="img-fluid" style="max-height: 60px;" src="{{ "/assets/img/logos/bas.png" | relative_url }}" alt="BAS Logo" />
+                    </div>
+                    <div class="col-8 col-sm-9">
+                        Major field operations support is provided by the 
+                        <a href="https://www.bas.ac.uk/">British Antarctic Survey</a>.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<script src="{{ "/assets/js/bootstrap.bundle.min.js" | relative_url }}"></script>
+<script src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha384-GNFwBvfVxBkLMJpYMOABq3c+d3KnQxudP/mGPkzpZSTYykLBNsZEnG2D9G/X/+7D" crossorigin="anonymous" async></script>

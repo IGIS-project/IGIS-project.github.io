@@ -1,0 +1,21 @@
+institutions:
+  - title: Swansea University
+    logo: /assets/img/logos/swansea.png
+    url: https://www.swansea.ac.uk/
+  - title: University of Exeter
+    logo: /assets/img/logos/exeter.png
+    url: https://www.exeter.ac.uk/
+  - title: British Antarctic Survey
+    logo: /assets/img/logos/bas.png
+    url: https://www.bas.ac.uk/ 
+  - title: Alfred Wegener Institute
+    logo: /assets/img/logos/awi.png
+    url: https://www.awi.de
+  - title: St Andrews
+    logo: /assets/img/logos/standrews.png
+    url: https://www.st-andrews.ac.uk/
+  - title: University of Tasmania
+    logo: /assets/img/logos/tasmania.png
+    url: https://www.utas.edu.au/
+  
+

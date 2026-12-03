@@ -1,0 +1,161 @@
+$my-var: #fff;
+$turquoise: #1CB8EC;
+$green: 	#50C878;
+$border-color: $turquoise;
+$headings-color: $green;
+
+$grid-gutter-width: 4rem;
+
+h1, h2, h3 {
+    text-transform: uppercase;
+}
+
+/* Overwrite bootstrap */
+@import "bootstrap/_functions.scss";
+@import "bootstrap/_variables.scss";
+@import "bootstrap/_mixins.scss";
+
+/* Page Header Configuration */
+
+$img-logo-size-sm: 120px;
+$img-logo-size: 220px;
+
+header div.container {
+    // height: $img-logo-size-sm;
+    height: calc($img-logo-size-sm / 2);
+}
+@include media-breakpoint-up(lg) {
+    header div.container {
+        // height: $img-logo-size-sm;
+        height: calc($img-logo-size / 2);
+    }
+}
+
+header div.logo {
+    // position: relative; 
+    // top: calc($img-logo-size-sm / 3);
+    @extend .align-middle;
+    
+}
+header div.logo img {
+    width: $img-logo-size-sm;
+    transition: transform 0.3s ease; // Smooth zoom animation
+}
+
+header div.logo a:hover img,
+header div.logo a:focus img {
+    transform: scale(1.3); // Enlarges logo by 10% (adjust to 1.05 or 1.15 as needed)
+}
+@include media-breakpoint-up(lg) {
+    header {
+        // height: $img-logo-size;
+    }
+    header div.logo img {
+        width: $img-logo-size;
+    }
+    header div.logo {
+        // position: relative; 
+        // top: calc($img-logo-size / 3);
+    }
+}
+
+body > header {
+    background-color: #000;
+
+    .lead {
+        color: #fff;
+        font-size: 1.25rem;  // Bootstrap's default for .lead is 1.25rem
+    }
+}
+.splash-image {
+    height: 50vh; 
+    background-position: center;
+    background-size: cover;
+}
+
+/* Navigation configuration */
+$navbar-nav-link-padding-x: 0;
+
+nav {
+    .nav-link, .navbar-toggler, .dropdown-menu .dropdown-item {
+        color: $green;
+        text-transform: uppercase;
+        border-color: rgba($turquoise, 0);
+    }
+    .nav-link, .navbar-toggler {
+         font-weight: bold;
+        font-size: 1.10rem;   // default is 1rem
+    }
+}
+
+nav .nav-link {
+    @extend .me-4;
+}
+
+nav .nav-link.active {
+    color: $green !important;
+    @extend .border-bottom;
+}
+
+nav .nav-link, .navbar-small .dropdown-menu .dropdown-item {
+    &:hover,
+    &:focus {
+        color: $green;
+        border-color: rgba($green, 1);
+        transition: 0.3s;
+        @extend .border-bottom;
+    }
+}
+
+.navbar-small {
+    @extend .navbar;
+}
+
+.navbar-small .nav-link.dropdown-toggle.show {
+    color: $turquoise !important;
+    border-bottom: none;
+}
+
+.navbar-small .dropdown-menu {
+    border-top-color: $turquoise !important;
+    border-bottom-color: $turquoise !important;
+    background-color: $white;
+    border-radius: 0;
+    margin-top: 0 !important;
+}
+
+/* Footer */
+.institution-logo {
+    @extend .pe-3;
+}
+
+.institution-logo img {
+    height: 40px !important;
+}
+
+.institution-logo:last-of-type {
+    @extend .me-0;
+}
+
+/* Misc elements */
+hr {
+    border-color: $turquoise !important;
+    opacity: 1 !important;
+}
+.btn.btn-primary {
+    background-color: #000;
+    border-color: #000;
+    color: #fff;
+
+    &:hover,
+    &:focus,
+    &:active {
+        background-color: #000;
+        border-color: $green;   // green outline on hover
+        color: $green;
+    }
+
+    &:focus {
+        box-shadow: 0 0 0 0.25rem rgba($green, 0.4);   // replaces Bootstrap's blue focus ring
+    }
+}

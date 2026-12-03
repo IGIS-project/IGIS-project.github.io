@@ -1,0 +1,65 @@
+---
+# Feel free to add content and custom Front Matter to this file.
+# To modify the layout, see https://jekyllrb.com/docs/themes/#overriding-theme-defaults
+
+layout: splash
+title: Home
+splashimg: /assets/img/plane_with_tents.jpg
+lib: leaflet
+---
+<div class="row">
+    <!-- Full-width Header -->
+    <div class="col-lg-12">
+        <h1>About IGIS</h1>
+        <hr class="border-3"/>
+    </div>
+
+    <!-- Left Column: Project Description -->
+    <div class="col-lg-6 mb-3 mb-lg-0">
+        <p>
+            IGIS investigates the role of deep groundwater beneath the West Antarctic Ice Sheet and how it interacts with the subglacial environment to influence flow of its ice streams – the fast-flow arteries that together discharge ~90% of West Antarctica’s ice into the ocean. Through an integrated programme of geophysical fieldwork and numerical modelling, we aim to improve understanding of these hidden processes and their implications for future ice-sheet change and sea-level rise.        </p>
+        <p>
+            Read more about the <a href="{{ 'fieldwork' | relative_url }}">ground-based campaign</a>, <a href="{{ 'airborne' | relative_url }}">airborne campaign</a> and <a href="{{ 'team' | relative_url }}">the team</a>.
+        </p>
+
+        <img src="{{ '/assets/img/IGIS_overview_legend.jpg' | relative_url }}"
+             alt="IGIS Overview Map" 
+             class="img-fluid w-100" 
+             style="max-height: 480px; height: auto; object-fit: contain;">
+    </div>
+
+    <!-- Right Column: Map Image (Uncropped)Project Description -->
+    <div class="col-lg-6">
+        <img src="{{ '/assets/img/IGIS_overview_map.jpg' | relative_url }}"
+             alt="IGIS Overview Map" 
+             class="img-fluid w-100" 
+             style="max-height: 500px; height: auto; object-fit: contain;">
+    </div>
+</div>
+<div class="row">
+    <div class="col-12-6 mb-3">
+        <h1>Blog Posts</h1>
+        <hr class="border-3"/>
+    </div>
+</div>
+<div class="row row-cols-1 row-cols-md-3 g-4">
+    {% if site.posts == empty %}
+    <div class="col-md-12">No blogs to display at the moment, come back later!</div>
+    {% else %}
+    {% for post in site.posts limit:3 %}
+    <div class="col-md-4">
+    {% include blog_card.html post=post use_description=true card_height="5rem" %}
+    </div>
+    {% endfor %}
+    </div>
+<div class="row">
+    <div class="col-12-6">
+        <p>
+            The IGIS blog has field reports and other notes from the project.  The latest blog posts are shown above.
+        </p>
+        <a href="{{ 'blog' | relative_url }}" class="btn btn-primary">View all blog posts</a>
+    </div>
+    {% endif %}
+</div>
+
+
