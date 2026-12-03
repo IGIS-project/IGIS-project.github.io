@@ -3,7 +3,7 @@ instruments:
     name: Airborne Radar
     text: Airborne ice-penetrating radar uses electromagnetic waves to measure ice thickness and map the bed beneath the ice sheet. By collecting measurements across the Institute Ice Stream, we can build detailed maps of subglacial topography and identify features that influence ice flow.
     imgurl: /assets/img/instrument_radar.jpg
-    link: /airborne/
+    link: /airborne
     linktext: Learn about IGIS-AIR
   - id: activeseis
     name: Active seismics
