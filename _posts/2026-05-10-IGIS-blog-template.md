@@ -1,9 +1,9 @@
 ---
 layout: splash
-title:  A summer with SLIDE
-description: Angus Moffat (University of Sheffield) reflects on his summer fieldwork at Isunnguata Sermia in 2024.
-splashimg: /assets/img/blogs/angus-blog/SC_heli.jpg
-image: /assets/img/blogs/angus-blog/SC_heli.jpg
+title:  IGIS Blog Template
+description: IGIS Blog post template
+splashimg: /assets/img/blogs/season2627-blog/[IMAGE-NAME-1].jpg
+image: /assets/img/blogs/season2627-blog/[IMAGE-NAME-1].jpg
 ---
 
 # [BLOG POST TITLE]
