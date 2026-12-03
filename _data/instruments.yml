@@ -10,7 +10,7 @@ instruments:
     text: Our active seismic surveys use vibrations generated at the surface to send seismic waves through the ice and underlying sediments. By measuring how these waves travel and reflect, we can investigate the structure, composition and physical properties of the subglacial environment, helping identify sedimentary layers and potential groundwater reservoirs.
     imgurl: /assets/img/instrument_seismics.jpg
   - id: apres
-    name: aPRES
+    name: ApRES
     text: ApRES is a ground-based radar system that measures changes in ice thickness and internal ice structure over time. By repeatedly measuring the ice column, it can detect subtle changes in ice thickness and investigate ice dynamics, basal melting and changes occurring at the ice-bed interface.
     imgurl: /assets/img/instrument_apres.jpg
   - id: magnet
