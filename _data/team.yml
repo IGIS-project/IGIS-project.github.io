@@ -20,6 +20,7 @@ team:
   - name: Adrian Luckman
     role: IGIS Co-Investigator
     affiliation: Swansea University
+    
 
   - name: TJ Young
     role: IGIS Co-Investigator
@@ -111,10 +112,10 @@ team:
     affiliation: British Antarctic Survey
 
   - name: Dennis Ludwig
-    role: IGIS-Air System Engineer
+    role: IGIS-AIR System Engineer
     affiliation: Alfred Wegener Institute
 
   - name: Maximilian Stöhr
-    role: IGIS-Air System Engineer
+    role: IGIS-AIR System Engineer
     affiliation: Alfred Wegener Institute
     
