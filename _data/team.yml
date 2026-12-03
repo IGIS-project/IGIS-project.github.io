@@ -20,7 +20,6 @@ team:
   - name: Adrian Luckman
     role: IGIS Co-Investigator
     affiliation: Swansea University
-    
 
   - name: TJ Young
     role: IGIS Co-Investigator
@@ -51,6 +50,8 @@ team:
   - name: Jessica MacFarquhar
     role: Affiliated PhD Student
     affiliation: Swansea University
+    photo: /assets/img/team/JessicaMacfarquhar.jpg
+    bio: Jessica MacFarquhar is a PhD student at Swansea University who will contribute to the ground-based geophysics component of IGIS. She has a background in mechanical engineering and industry geophysics and is incredibly excited to apply these skills to work with such a talented group of scientists! 
 
   - name: Reka Ungar
     role: Affiliated Masters by Research Student
@@ -60,7 +61,6 @@ team:
     role: IGIS Team Member
     affiliation: British Antarctic Survey
 
- 
   - name: Coen Hofstede
     role: IGIS Team Member
     affiliation: Alfred Wegener Institute
