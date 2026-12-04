@@ -4,7 +4,7 @@ instruments:
     text: Magnetotellurics (MT) uses naturally occurring variations in the Earth's magnetic and electric fields to investigate electrical properties deep beneath the surface. As rocks containing liquid water are more electrically conductive than frozen or drier rocks, MT provides a means of identifying potential groundwater reservoirs and mapping their distribution beneath the ice.
     imgurl: /assets/img/instrument_mt.jpg
   - id: activeseis
-    name: Active-source seismology
+    name: Active-source seismics
     text: Our active-source seismic surveys use vibrations generated at the surface - both by shaking the ice surface with a large vibrating truck and setting off explosive charges - to send seismic waves through the ice and underlying sediments. By measuring how these waves travel, reflect and refract, we can investigate the structure, composition and physical properties of the subglacial environment, helping identify and characterise sedimentary layers and potential groundwater reservoirs.
     imgurl: /assets/img/instrument_seismics.jpg
   - id: apres
