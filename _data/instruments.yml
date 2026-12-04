@@ -1,10 +1,8 @@
 instruments:
-  - id: radar
-    name: Airborne Radar
-    text: Airborne ice-penetrating radar uses electromagnetic waves to measure ice thickness and map the bed beneath the ice sheet. By collecting measurements across the Institute Ice Stream, we can build detailed maps of subglacial topography and identify features that influence ice flow.
-    imgurl: /assets/img/instrument_radar.jpg
-    link: /airborne
-    linktext: Learn about IGIS-AIR
+- id: passiveseis
+    name: Passive seismics
+    text: Our passive seismics surveying will use sensitive broadband seismometers to continuously record natural seismic vibrations across a range of frequencies. By analysing these signals, we can investigate basal conditions and hydrology beneath the ice stream.
+    imgurl: /assets/img/instrument_passive.jpg
   - id: activeseis
     name: Active seismics
     text: Our active seismic surveys use vibrations generated at the surface to send seismic waves through the ice and underlying sediments. By measuring how these waves travel and reflect, we can investigate the structure, composition and physical properties of the subglacial environment, helping identify sedimentary layers and potential groundwater reservoirs.
