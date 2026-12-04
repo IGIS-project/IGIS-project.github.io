@@ -1,17 +1,18 @@
 instruments:
-  - id: passiveseis
-    name: Passive seismics
-    text: Our passive seismics surveying will use sensitive broadband seismometers to continuously record natural seismic vibrations across a range of frequencies. By analysing these signals, we can investigate basal conditions and hydrology beneath the ice stream.
-    imgurl: /assets/img/instrument_passive.jpg
+  - id: magnet
+    name: Magnetotellurics
+    text: Magnetotellurics (MT) uses naturally occurring variations in the Earth's magnetic and electric fields to investigate electrical properties deep beneath the surface. As rocks containing liquid water are more electrically conductive than frozen or drier rocks, MT provides a means of identifying potential groundwater reservoirs and mapping their distribution beneath the ice.
+    imgurl: /assets/img/instrument_mt.jpg
   - id: activeseis
-    name: Active seismics
-    text: Our active seismic surveys use vibrations generated at the surface to send seismic waves through the ice and underlying sediments. By measuring how these waves travel and reflect, we can investigate the structure, composition and physical properties of the subglacial environment, helping identify sedimentary layers and potential groundwater reservoirs.
+    name: Active-source seismology
+    text: Our active-source seismic surveys use vibrations generated at the surface - both by shaking the ice surface with a large vibrating truck and setting off explosive charges - to send seismic waves through the ice and underlying sediments. By measuring how these waves travel, reflect and refract, we can investigate the structure, composition and physical properties of the subglacial environment, helping identify and characterise sedimentary layers and potential groundwater reservoirs.
     imgurl: /assets/img/instrument_seismics.jpg
   - id: apres
     name: ApRES
     text: ApRES is a ground-based radar system that measures changes in ice thickness and internal ice structure over time. By repeatedly measuring the ice column, it can detect subtle changes in ice thickness and investigate ice dynamics, basal melting and changes occurring at the ice-bed interface.
     imgurl: /assets/img/instrument_apres.jpg
-  - id: magnet
-    name: Magnetotellurics
-    text: Magnetotellurics uses naturally occurring variations in the Earth's magnetic and electric fields to investigate electrical properties deep beneath the surface. As liquid water is more electrically conductive than frozen or dry materials, MT provides a means of identifying potential groundwater reservoirs and mapping their distribution beneath the ice.
-    imgurl: /assets/img/instrument_mt.jpg
+  - id: passiveseis
+    name: Passive seismology
+    text: Our passive seismics surveying will use sensitive broadband seismometers to continuously record natural seismic vibrations across a range of frequencies. By analysing these signals, we can investigate basal mechanical and hydrological conditions beneath the ice as well as deeper structures within the groundwater reservoirs.
+    imgurl: /assets/img/instrument_passive.jpg
+
