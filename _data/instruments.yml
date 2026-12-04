@@ -1,5 +1,5 @@
 instruments:
-- id: passiveseis
+  - id: passiveseis
     name: Passive seismics
     text: Our passive seismics surveying will use sensitive broadband seismometers to continuously record natural seismic vibrations across a range of frequencies. By analysing these signals, we can investigate basal conditions and hydrology beneath the ice stream.
     imgurl: /assets/img/instrument_passive.jpg
