@@ -5,7 +5,7 @@ instruments:
     imgurl: /assets/img/instrument_mt.jpg
   - id: activeseis
     name: Active-source seismics
-    text: Our active-source seismic surveys use vibrations generated at the surface - both by shaking the ice surface with a large vibrating truck and setting off explosive charges - to send seismic waves through the ice and underlying sediments. By measuring how these waves travel, reflect and refract, we can investigate the structure, composition and physical properties of the subglacial environment, helping identify and characterise sedimentary layers and potential groundwater reservoirs.
+    text: Our active-source seismic surveys use vibrations generated at the surface - both by shaking it with a large vibrating truck and setting off explosive charges - to send seismic waves through the ice and underlying sediments. By measuring how these waves travel, reflect and refract, we can investigate the structure, composition and physical properties of the subglacial environment, helping identify and characterise sedimentary layers and potential groundwater reservoirs.
     imgurl: /assets/img/instrument_seismics.jpg
   - id: apres
     name: ApRES
