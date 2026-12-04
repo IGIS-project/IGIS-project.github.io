@@ -30,7 +30,7 @@ team:
   - name: Anton Vestergaard Herdal
     role: IGIS Team Member
     affiliation: Alfred Wegener Institute
-    photo: /assets/img/team/AVHerdal.jpg
+    photo: /assets/img/team/AVHerdal.png
     bio: Anton V. Herdal, a trained toolmaker and mechanical engineer, is a vibroseis technician at the Geological Survey of Denmark and Greenland, where he is involved in several seismic programs and heads up the technical work on the SeisSustain project. Led by Professor Nanna Karlsson and inspired in large part by IGIS, the SeisSustain project aims to deploy vibroseis equipment on the Greenland ice sheet and ultimately uncover what lies beneath the ice. Anton joins the IGIS traverse as the seismic team's handyman and PistenBully operator, taking care of daily maintenance and mechanical troubleshooting. He likes to play in the mud (and the snow) and prefers dirty, unglamorous, hands-on work. In his free time he enjoys wood- and metalworking, building and riding mountain bikes, angling, and the occasional round of golf.
 
   - name: Siobhan Killingbeck
@@ -78,7 +78,7 @@ team:
   - name: Daniela Jansen
     role: IGIS-AIR Co-Investigator
     affiliation: Alfred Wegener Institute
-    photo: /assets/img/team/Daniela2.jpg
+    photo: /assets/img/team/Daniela2.jpeg
     bio: Daniela Jansen is a senior scientist at the Alfred Wegener Institute (AWI) in Bremerhaven, Germany.  She is part of the IGIS-Air team and Co-Investigator and will operate the radar during the flights with the POLAR 6 and process the data. She is curious about the signature of the Bungenstock-Ice Rise shear margin in the radar stratigraphy.
 
   - name: Emma Chizzali
