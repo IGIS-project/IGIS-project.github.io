@@ -78,6 +78,8 @@ team:
   - name: Daniela Jansen
     role: IGIS-AIR Co-Investigator
     affiliation: Alfred Wegener Institute
+    photo: /assets/img/team/Daniela2.jpg
+    bio: Daniela Jansen is a senior scientist at the Alfred Wegener Institute (AWI) in Bremerhaven, Germany.  She is part of the IGIS-Air team and Co-Investigator and will operate the radar during the flights with the POLAR 6 and process the data. She is curious about the signature of the Bungenstock-Ice Rise shear margin in the radar stratigraphy.
 
   - name: Emma Chizzali
     role: IGIS Team Member
@@ -90,6 +92,8 @@ team:
   - name: Becky Sanderson
     role: IGIS-AIR Team Member
     affiliation: Newcastle University
+    photo: /assets/img/team/BeckySanderson.jpg
+    bio: Becky Sanderson is a lecturer based at Newcastle University. Becky is an IGIS-AIR Team Member and will contribute to the wider discussion of the aerogeophysical survey and interpretation of the acquired data.
 
   - name: Neil Ross
     role: IGIS-AIR Co-Investigator
