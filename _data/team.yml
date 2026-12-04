@@ -60,6 +60,8 @@ team:
   - name: Aisling Dunn
     role: IGIS Team Member
     affiliation: British Antarctic Survey
+    photo: /assets/img/team/AislingDunn.jpeg
+    bio: Aisling is a glacier geophysicist at the British Antarctic Survey. She uses geophysical techniques to study Antarctica across a wide range of scales, from how the convecting mantle beneath the continent has shaped its topography over millions of years all the way down to the microfractures that break ice apart. As part of the IGIS team, she will be in the field collecting the active-source seismic data which will help constrain the distribution and geometry of sedimentary basins, and what this means for the subglacial hydrology systems. 
 
   - name: Coen Hofstede
     role: IGIS Team Member
