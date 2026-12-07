@@ -72,6 +72,8 @@ team:
   - name: Olaf Eisen
     role: IGIS-AIR Co-Investigator, IGIS Team Member
     affiliation: Alfred Wegener Institute
+    photo: /assets/img/team/olaf-eisen.jpg
+    bio: Olaf Eisen is Head of the field glaciology group at the Alfred Wegener Institute and a professor for glaciology at the University of Bremen. With over two decades of experience of applying geophysical techniques on glaciers and ice sheets, he heads a team in charge of operating the Alfred Wegener Institute's vibroseismic source and seismic streamer during the IGIS traverses. These processes aim to continuously map the subglacial structure in the survey area of the Institute Ice Stream and Bungestock Ice Rise. The team's equipment is tailor-made for such an operation, and combines a seismic vibrator with a snowstreamer, towed by a tracked vehicle from shot location to shot location. This enables the team to record around 20 kilometers of profiles per day. They will perform subsequent data analysis and interpretation to determine basal properties and subglacial geologic structure.
 
   - name: Daniel Steinhage
     role: IGIS-AIR Co-Investigator
@@ -114,6 +116,7 @@ team:
   - name: Sam Hunt
     role: Field Operations Manager
     affiliation: British Antarctic Survey
+    photo: /assets/img/team/SamHunt.jpg
   
   - name: Ben Stimson
     role: IGIS Field Guide
