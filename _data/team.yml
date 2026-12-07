@@ -90,6 +90,8 @@ team:
   - name: Anya Reading
     role: IGIS Team Member
     affiliation: University of Tasmania
+    photo: /assets/img/team/AnyaReading.jpg
+    bio: Anya Reading is a Professor of Geophysics, and ARC Laureate Fellow, at University of Tasmania (School of Natural Sciences, Physics). She founded the Compute Antarctic Group and leads the GRIT Facility (Geophysical Research Instrumentation) to link innovations in seismic and integrated geophysics methodology with spatial data inference, focussed on remote and challenging environments. Anya also enjoys field aspects of geophysics too (especially digging holes and filling them in again), all with the aim of discovering hidden landscapes and Earth-ice interactions. She loves mountains and music, and is excited to be part of the IGIS on-ground seismics and MT team.
 
   - name: Becky Sanderson
     role: IGIS-AIR Team Member
