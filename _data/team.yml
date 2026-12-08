@@ -114,9 +114,10 @@ team:
     affiliation: British Antarctic Survey
 
   - name: Sam Hunt
-    role: Field Operations Manager
+    role: Traverse Field Operations Manager
     affiliation: British Antarctic Survey
     photo: /assets/img/team/SamHunt.jpg
+    bio: Sam Hunt is Traverse Field Operations Manager at the British Antarctic Survey. He has been working with the Field, Vehicles, and Science teams to facilitate the IGIS project through identifying safe routing, ensuring sufficient equipment and supply, and coordinating logistics. He will be the Field Lead for the IGIS Traverse as well as coordinating the broader IGIS field teams. When he is not sitting with glazed eyes in front of a passing GPR radargram, he can often be found in the caboose, singing to himself and baking mince pies.
   
   - name: Ben Stimson
     role: IGIS Field Guide
