@@ -26,6 +26,8 @@ team:
   - name: TJ Young
     role: IGIS Co-Investigator
     affiliation: University of St Andrews
+    photo: /assets/img/team/TJYoung.jpeg
+    bio: TJ Young is a Lecturer in Physical Geography at the University of St Andrews, and a Co-Investigator of the IGIS Project where he leads modelling of the groundwater system beneath Institute Ice Stream and the wider Antarctic Ice Sheet. Alongside interests in groundwater-ice interactions, he also hopes to image the ice fabric of the Weddell Sea Sector, and is conducting radar polarimetry experiments during the IGIS field seasons to understand how fabric influences ice flow in the region. By reconstructing the past dynamics of glacier flow, the underlying groundwater aquifer, the downstream ocean, and their interconnected relationships, he aims to reveal how the West Antarctic Ice Sheet has behaved in the past—and how it would evolve in the future.
 
   - name: Anton Vestergaard Herdal
     role: IGIS Team Member
